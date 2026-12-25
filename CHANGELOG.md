@@ -16,6 +16,16 @@ All notable changes to DockSec are documented in this file.
   as `--provider` and the comma-separated `--format`, files and subcommands. See
   the CLI reference for how to install it. (#290)
 
+### Fixed
+
+- **The exploit chains documentation page was corrected and completed.** The
+  page on the documentation site now lists all four chains, uses the two-service
+  lateral-movement example with the correct rule severities, and includes real
+  output from `examples/compose/docker-compose-insecure.yml`. The duplicate
+  `docs/exploit-chains.md` was removed. (#329)
+
+## 2026.12.26
+
 ### Removed
 
 - **The deprecated `--skip-ai-scoring` flag and its `skip_ai_scoring` config key
